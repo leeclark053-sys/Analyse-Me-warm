@@ -1,0 +1,9 @@
+{
+  "name": "Analyse Me!",
+  "short_name": "Analyse Me",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#fffaf5",
+  "icons": []
+}
